@@ -15,19 +15,19 @@
       "repo": "Project-Rose/Inkay-Roseverse"
     },
     {
-      "id": "Revivetendo",
+      "id": "revivetendo",
       "name": "Revivetendo",
       "color": "FFAAFFFF",
       "type": "github_raw",
       "repo": "Happynico7504/Inkay-NicoChristmann"
     },
     {
-      "id": "splatfestival",
-      "name": "Splatfestival Network",
+      "id": "altendo",
+      "name": "Altendo Network (SPFN)",
       "color": "403020FF",
       "type": "direct_raw",
-      "wms_url": "https://git.spbr.net/spacebar/inkay/releases/download/latest/Inkay-spfn.wms",
-      "wps_url": "https://git.spbr.net/spacebar/inkay/releases/download/latest/Inkay-spfn.wps"
+      "wms_url": "https://altendo.network/downloads/Malamar-altendo.wms",
+      "wps_url": "https://altendo.network/downloads/Malamar-altendo.wps"
     },
     {
       "id": "protarium",
